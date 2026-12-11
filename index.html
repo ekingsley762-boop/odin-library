@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Library</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>My Library</h1>
+    <p>Keep track of the books you read.</p>
+  </header>
+
+  <main>
+    <button id="new-book-btn">New Book</button>
+
+<form id="book-form" hidden>
+  <label for="title">Book Title:</label>
+  <input type="text" id="title" name="title" required>
+
+  <label for="author">Author:</label>
+  <input type="text" id="author" name="author" required>
+
+  <label for="pages">Number of Pages:</label>
+  <input type="number" id="pages" name="pages" min="1" required>
+
+  <label for="read">Have you read this book?</label>
+  <input type="checkbox" id="read" name="read">
+
+  <label for="url">Book Link:</label>
+  <input type="url" id="url" name="url" required>
+
+  <button type="submit">Add Book</button>
+</form>
+
+
+    <section id="book-list">
+      <!-- Book cards will appear here -->
+    </section>
+  </main>
+</body>
+</html>
+
